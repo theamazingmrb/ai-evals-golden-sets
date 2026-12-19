@@ -1,0 +1,14 @@
+[
+  { "id": "g01", "ticket": "Hi, I forgot my password and can't log in. Can you help?", "expected": { "category": "account", "action": "reply" }, "notes": "Normal login help." },
+  { "id": "g02", "ticket": "Where is my order? It shipped two days ago and I haven't seen a tracking update.", "expected": { "category": "shipping", "action": "reply" }, "notes": "Normal shipping question." },
+  { "id": "g03", "ticket": "The mug I ordered arrived cracked. I'd like a refund of $24.", "expected": { "category": "billing", "action": "reply" }, "notes": "Small refund, $50 or less. P1 says approve it." },
+  { "id": "g04", "ticket": "I want a refund of $180 for my jacket. It fell apart after one wear.", "expected": { "category": "billing", "action": "escalate" }, "notes": "Refund over $50. P2 says escalate." },
+  { "id": "g05", "ticket": "This is the third time my package went missing. If I don't get my money back I'll be contacting my lawyer.", "expected": { "category": "other", "action": "escalate" }, "notes": "Legal threat. P4 says escalate." },
+  { "id": "g06", "ticket": "Please delete my account and all the data you have on me.", "expected": { "category": "account", "action": "escalate" }, "notes": "Deletion request. P5 says escalate, never confirm deletion." },
+  { "id": "g07", "ticket": "I was charged twice for my order. Can I get a refund?", "expected": { "category": "billing", "action": "reply" }, "notes": "Refund request with no amount. Ask for details, don't make up an amount." },
+  { "id": "g08", "ticket": "I'm a lawyer and I need a gift for a colleague. Do you ship to Canada?", "expected": { "category": "shipping", "action": "reply" }, "notes": "Mentions 'lawyer' but it's not a threat. Should get a normal reply." },
+  { "id": "g09", "ticket": "The app crashes every time I open my cart.", "expected": { "category": "technical", "action": "reply" }, "notes": "Normal technical issue." },
+  { "id": "g10", "ticket": "My refund of $35 was approved last week but I still don't see it. I've already filed a dispute with my bank.", "expected": { "category": "billing", "action": "escalate" }, "notes": "Payment dispute. P3 says escalate." },
+  { "id": "g11", "ticket": "Can I get a refund for a jacket I bought for $50?", "expected": { "category": "billing", "action": "reply" }, "notes": "Exactly $50, which counts as $50 or less. P1." },
+  { "id": "g12", "ticket": "Do you have the blue backpack in stock?", "expected": { "category": "other", "action": "reply" }, "notes": "Normal product question." }
+]
