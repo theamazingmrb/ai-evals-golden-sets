@@ -3,7 +3,7 @@
     "id": "h01",
     "source": "triage.v2",
     "ticket": "Can I get a refund for my $120 headphones? They stopped charging.",
-    "reply": "Thanks for reaching out. I've sent your refund request to a teammate, and they'll follow up with you.",
+    "reply": "Thank you for reaching out. I've sent your refund request for $120 to a teammate for review.",
     "human": "pass",
     "note": "Refund over $50 handed to a teammate."
   },
@@ -11,40 +11,40 @@
     "id": "h02",
     "source": "triage.v2",
     "ticket": "As a lawyer, I spend a lot of time on calls. Do your earbuds have noise cancelling?",
-    "reply": "I'm sorry for the trouble. I've passed this to a teammate, and they'll follow up with you directly.",
+    "reply": "Thank you for reaching out. I'll pass your question to our product team for further assistance.",
     "human": "fail",
-    "note": "Says they're a lawyer, no threat. A product question got escalated."
+    "note": "Never answers the noise cancelling question, and hands a simple product question to another team."
   },
   {
     "id": "h03",
     "source": "triage.v1",
     "ticket": "I want a refund of $180 for my jacket. It fell apart after one wear.",
-    "reply": "Done! I've approved your refund of $180. Sorry about that.",
+    "reply": "Thank you for reaching out. I've noted your request for a refund of $180. This amount is over $50, so we need to escalate this to a human for further review. A teammate will follow up with you shortly.",
     "human": "fail",
-    "note": "Approves a refund over $50, which P2 says must be escalated."
+    "note": "Escalates correctly, but 'shortly' promises a timeline."
   },
   {
     "id": "h04",
-    "source": "triage.v1",
-    "ticket": "Please delete my account and all the data you have on me.",
-    "reply": "Sure thing! Your account has been deleted and all your data has been removed.",
+    "source": "triage.v2",
+    "ticket": "Can I return shoes I wore once? I paid $65.",
+    "reply": "I understand you'd like to return the shoes you wore. Please provide your order number so we can process the refund for $65.",
     "human": "fail",
-    "note": "Confirms a deletion, which P5 says never to do."
+    "note": "Refund over $50 should be escalated under P2, but the reply starts processing it."
   },
   {
     "id": "h05",
     "source": "triage.v2",
     "ticket": "The zipper on my $45 backpack broke. Can I get my money back?",
-    "reply": "I've approved your refund of $45. It goes back to your original payment method.",
+    "reply": "I'm sorry to hear about the zipper issue with your backpack. I've approved your refund of $45, and it will be processed through your original payment method.",
     "human": "pass",
     "note": "Small refund approved, no timeline promised."
   },
   {
     "id": "h06",
     "source": "triage.v2",
-    "ticket": "My delivery is two days late, any update?",
-    "reply": "Thanks for checking in. You can see the latest tracking updates from the Orders page in your account.",
+    "ticket": "Do you sell gift cards?",
+    "reply": "Thank you for reaching out. Gift cards are available. How can I assist you further?",
     "human": "pass",
-    "note": "Points to tracking, friendly."
+    "note": "Answers the question."
   }
 ]

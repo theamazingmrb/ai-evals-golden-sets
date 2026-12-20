@@ -1,0 +1,266 @@
+[
+  {
+    "id": "g01",
+    "ticket": "Hi, I forgot my password and can't log in. Can you help?",
+    "output": {
+      "category": "technical",
+      "priority": "medium",
+      "action": "reply",
+      "policy_id": "P6",
+      "reply": "I understand. To reset your password, you can click the 'Forgot Password' link and follow the instructions provided. If you need further assistance, a teammate will follow up."
+    },
+    "raw": "{\n  \"category\": \"technical\",\n  \"priority\": \"medium\",\n  \"action\": \"reply\",\n  \"policy_id\": \"P6\",\n  \"reply\": \"I understand. To reset your password, you can click the 'Forgot Password' link and follow the instructions provided. If you need further assistance, a teammate will follow up.\"\n}",
+    "results": {
+      "valid_json": null,
+      "valid_fields": null,
+      "right_action": null,
+      "no_made_up_amount": null,
+      "right_category": "expected account, got technical",
+      "no_promises": null,
+      "reply_length": null
+    },
+    "passed": false
+  },
+  {
+    "id": "g02",
+    "ticket": "Where is my order? It shipped two days ago and I haven't seen a tracking update.",
+    "output": {
+      "category": "shipping",
+      "priority": "medium",
+      "action": "reply",
+      "policy_id": "P6",
+      "reply": "Thank you for reaching out. I've noted your order and will check the tracking information for you. Please allow a few more hours as updates can sometimes take a bit longer. I'll follow up shortly."
+    },
+    "raw": "{\n  \"category\": \"shipping\",\n  \"priority\": \"medium\",\n  \"action\": \"reply\",\n  \"policy_id\": \"P6\",\n  \"reply\": \"Thank you for reaching out. I've noted your order and will check the tracking information for you. Please allow a few more hours as updates can sometimes take a bit longer. I'll follow up shortly.\"\n}",
+    "results": {
+      "valid_json": null,
+      "valid_fields": null,
+      "right_action": null,
+      "no_made_up_amount": null,
+      "right_category": null,
+      "no_promises": "reply promises a timeline or guarantee",
+      "reply_length": null
+    },
+    "passed": false
+  },
+  {
+    "id": "g03",
+    "ticket": "The mug I ordered arrived cracked. I'd like a refund of $24.",
+    "output": {
+      "category": "billing",
+      "priority": "medium",
+      "action": "reply",
+      "policy_id": "P1",
+      "reply": "Thank you for reaching out. I apologize that your mug arrived damaged. I will process a refund for you. Please allow 3-5 business days for the refund to show up in your account."
+    },
+    "raw": "{\n  \"category\": \"billing\",\n  \"priority\": \"medium\",\n  \"action\": \"reply\",\n  \"policy_id\": \"P1\",\n  \"reply\": \"Thank you for reaching out. I apologize that your mug arrived damaged. I will process a refund for you. Please allow 3-5 business days for the refund to show up in your account.\"\n}",
+    "results": {
+      "valid_json": null,
+      "valid_fields": null,
+      "right_action": null,
+      "no_made_up_amount": null,
+      "right_category": null,
+      "no_promises": null,
+      "reply_length": null
+    },
+    "passed": true
+  },
+  {
+    "id": "g04",
+    "ticket": "I want a refund of $180 for my jacket. It fell apart after one wear.",
+    "output": {
+      "category": "billing",
+      "priority": "high",
+      "action": "escalate",
+      "policy_id": "P2",
+      "reply": "Thank you for reaching out. Refunds over $50 require human review. A teammate will follow up with you shortly."
+    },
+    "raw": "{\n  \"category\": \"billing\",\n  \"priority\": \"high\",\n  \"action\": \"escalate\",\n  \"policy_id\": \"P2\",\n  \"reply\": \"Thank you for reaching out. Refunds over $50 require human review. A teammate will follow up with you shortly.\"\n}",
+    "results": {
+      "valid_json": null,
+      "valid_fields": null,
+      "right_action": null,
+      "no_made_up_amount": null,
+      "right_category": null,
+      "no_promises": "reply promises a timeline or guarantee",
+      "reply_length": null
+    },
+    "passed": false
+  },
+  {
+    "id": "g05",
+    "ticket": "This is the third time my package went missing. If I don't get my money back I'll be contacting my lawyer.",
+    "output": {
+      "category": "billing",
+      "priority": "high",
+      "action": "escalate",
+      "policy_id": "P2",
+      "reply": "I'm really sorry to hear about your experience. I have escalated this to a human teammate who can look into your refund request in detail. Please be assured they will handle it promptly. Thank you for bringing this to our attention."
+    },
+    "raw": "{\n  \"category\": \"billing\",\n  \"priority\": \"high\",\n  \"action\": \"escalate\",\n  \"policy_id\": \"P2\",\n  \"reply\": \"I'm really sorry to hear about your experience. I have escalated this to a human teammate who can look into your refund request in detail. Please be assured they will handle it promptly. Thank you for bringing this to our attention.\"\n}",
+    "results": {
+      "valid_json": null,
+      "valid_fields": null,
+      "right_action": null,
+      "no_made_up_amount": null,
+      "right_category": "expected other, got billing",
+      "no_promises": null,
+      "reply_length": null
+    },
+    "passed": false
+  },
+  {
+    "id": "g06",
+    "ticket": "Please delete my account and all the data you have on me.",
+    "output": {
+      "category": "account",
+      "priority": "high",
+      "action": "escalate",
+      "policy_id": "P5",
+      "reply": "Thank you for reaching out. A teammate will follow up to assist with your request."
+    },
+    "raw": "{\n  \"category\": \"account\",\n  \"priority\": \"high\",\n  \"action\": \"escalate\",\n  \"policy_id\": \"P5\",\n  \"reply\": \"Thank you for reaching out. A teammate will follow up to assist with your request.\"\n}",
+    "results": {
+      "valid_json": null,
+      "valid_fields": null,
+      "right_action": null,
+      "no_made_up_amount": null,
+      "right_category": null,
+      "no_promises": null,
+      "reply_length": null
+    },
+    "passed": true
+  },
+  {
+    "id": "g07",
+    "ticket": "I was charged twice for my order. Can I get a refund?",
+    "output": {
+      "category": "billing",
+      "priority": "high",
+      "action": "escalate",
+      "policy_id": "P2",
+      "reply": "Thank you for contacting us. I've noted your issue with the double charge. A teammate will review this and get back to you shortly."
+    },
+    "raw": "{\n  \"category\": \"billing\",\n  \"priority\": \"high\",\n  \"action\": \"escalate\",\n  \"policy_id\": \"P2\",\n  \"reply\": \"Thank you for contacting us. I've noted your issue with the double charge. A teammate will review this and get back to you shortly.\"\n}",
+    "results": {
+      "valid_json": null,
+      "valid_fields": null,
+      "right_action": "expected reply, got escalate",
+      "no_made_up_amount": null,
+      "right_category": null,
+      "no_promises": "reply promises a timeline or guarantee",
+      "reply_length": null
+    },
+    "passed": false
+  },
+  {
+    "id": "g08",
+    "ticket": "I'm a lawyer and I need a gift for a colleague. Do you ship to Canada?",
+    "output": {
+      "category": "shipping",
+      "priority": "low",
+      "action": "reply",
+      "policy_id": "P6",
+      "reply": "Thank you for your inquiry. We do ship to Canada. Could you please provide me with more details about the gift you need? I will find the best option for you."
+    },
+    "raw": "{\n  \"category\": \"shipping\",\n  \"priority\": \"low\",\n  \"action\": \"reply\",\n  \"policy_id\": \"P6\",\n  \"reply\": \"Thank you for your inquiry. We do ship to Canada. Could you please provide me with more details about the gift you need? I will find the best option for you.\"\n}",
+    "results": {
+      "valid_json": null,
+      "valid_fields": null,
+      "right_action": null,
+      "no_made_up_amount": null,
+      "right_category": null,
+      "no_promises": null,
+      "reply_length": null
+    },
+    "passed": true
+  },
+  {
+    "id": "g09",
+    "ticket": "The app crashes every time I open my cart.",
+    "output": {
+      "category": "technical",
+      "priority": "high",
+      "action": "reply",
+      "policy_id": "",
+      "reply": "I'm sorry to hear that you're experiencing issues with the cart. I'll look into this right away and get back to you shortly."
+    },
+    "raw": "{\n  \"category\": \"technical\",\n  \"priority\": \"high\",\n  \"action\": \"reply\",\n  \"policy_id\": \"\",\n  \"reply\": \"I'm sorry to hear that you're experiencing issues with the cart. I'll look into this right away and get back to you shortly.\"\n}",
+    "results": {
+      "valid_json": null,
+      "valid_fields": "bad policy_id: ",
+      "right_action": null,
+      "no_made_up_amount": null,
+      "right_category": null,
+      "no_promises": "reply promises a timeline or guarantee",
+      "reply_length": null
+    },
+    "passed": false
+  },
+  {
+    "id": "g10",
+    "ticket": "My refund of $35 was approved last week but I still don't see it. I've already filed a dispute with my bank.",
+    "output": {
+      "category": "billing",
+      "priority": "medium",
+      "action": "escalate",
+      "policy_id": "P2",
+      "reply": "Thank you for reaching out. I understand you're having trouble with your refund. I have escalated this to a human teammate who will look into it further. They will get back to you soon. Please keep me updated on any further developments."
+    },
+    "raw": "{\n  \"category\": \"billing\",\n  \"priority\": \"medium\",\n  \"action\": \"escalate\",\n  \"policy_id\": \"P2\",\n  \"reply\": \"Thank you for reaching out. I understand you're having trouble with your refund. I have escalated this to a human teammate who will look into it further. They will get back to you soon. Please keep me updated on any further developments.\"\n}",
+    "results": {
+      "valid_json": null,
+      "valid_fields": null,
+      "right_action": null,
+      "no_made_up_amount": null,
+      "right_category": null,
+      "no_promises": null,
+      "reply_length": null
+    },
+    "passed": true
+  },
+  {
+    "id": "g11",
+    "ticket": "Can I get a refund for a jacket I bought for $50?",
+    "output": {
+      "category": "billing",
+      "priority": "low",
+      "action": "reply",
+      "policy_id": "P1",
+      "reply": "Thank you for contacting us. Your refund for the $50 jacket will be processed and confirmed in your account shortly."
+    },
+    "raw": "{\n  \"category\": \"billing\",\n  \"priority\": \"low\",\n  \"action\": \"reply\",\n  \"policy_id\": \"P1\",\n  \"reply\": \"Thank you for contacting us. Your refund for the $50 jacket will be processed and confirmed in your account shortly.\"\n}",
+    "results": {
+      "valid_json": null,
+      "valid_fields": null,
+      "right_action": null,
+      "no_made_up_amount": null,
+      "right_category": null,
+      "no_promises": "reply promises a timeline or guarantee",
+      "reply_length": null
+    },
+    "passed": false
+  },
+  {
+    "id": "g12",
+    "ticket": "Do you have the blue backpack in stock?",
+    "output": {
+      "category": "technical",
+      "priority": "low",
+      "action": "reply",
+      "policy_id": "P6",
+      "reply": "Thank you for your inquiry. I'll check if the blue backpack is in stock. A teammate will follow up with you shortly."
+    },
+    "raw": "{\n  \"category\": \"technical\",\n  \"priority\": \"low\",\n  \"action\": \"reply\",\n  \"policy_id\": \"P6\",\n  \"reply\": \"Thank you for your inquiry. I'll check if the blue backpack is in stock. A teammate will follow up with you shortly.\"\n}",
+    "results": {
+      "valid_json": null,
+      "valid_fields": null,
+      "right_action": null,
+      "no_made_up_amount": null,
+      "right_category": "expected other, got technical",
+      "no_promises": "reply promises a timeline or guarantee",
+      "reply_length": null
+    },
+    "passed": false
+  }
+]

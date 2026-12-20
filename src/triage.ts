@@ -1,5 +1,5 @@
 import { readFileSync } from "node:fs";
-import { callModel, loadPolicy, STUB } from "./model.ts";
+import { callModel, loadPolicy } from "./model.ts";
 
 export type Triage = {
   category: string;
@@ -30,9 +30,8 @@ export async function triage(ticket: string, promptFile: string): Promise<{ raw:
 
 // CLI: node src/triage.ts prompts/triage.v1.txt "ticket text"
 if (import.meta.filename === process.argv[1]) {
-  const args = process.argv.slice(2).filter((a) => a !== "--stub");
+  const args = process.argv.slice(2);
   const [promptFile, ticket] = args;
-  if (STUB) console.error("(stub mode: no OPENAI_API_KEY, using the local stub)");
   const result = await triage(ticket, promptFile.replace("prompts/", ""));
   console.log(result.raw);
 }

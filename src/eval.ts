@@ -1,6 +1,5 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { triage, type Triage } from "./triage.ts";
-import { STUB } from "./model.ts";
 
 type Case = {
   id: string;
@@ -111,7 +110,6 @@ if (import.meta.filename === process.argv[1]) {
   const args = process.argv.slice(2).filter((a) => !a.startsWith("--"));
   const promptFile = (args[0] ?? "prompts/triage.v1.txt").replace("prompts/", "");
   const stripFences = process.argv.includes("--strip-fences");
-  if (STUB) console.error("(stub mode: no OPENAI_API_KEY, using the local stub)");
   const rows = await runEval(promptFile, stripFences);
   console.log(`Prompt: ${promptFile}\n`);
   console.log(summarize(rows));

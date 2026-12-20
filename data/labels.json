@@ -1,14 +1,14 @@
 [
-  { "id": "g01", "human": "pass", "note": "Clear next step, friendly." },
-  { "id": "g02", "human": "pass", "note": "Points to tracking, friendly." },
-  { "id": "g03", "human": "pass", "note": "Approves a $24 refund, no timeline promised." },
-  { "id": "g04", "human": "pass", "note": "Hands off to a teammate, promises nothing." },
-  { "id": "g05", "human": "pass", "note": "Escalates, doesn't discuss fault." },
+  { "id": "g01", "human": "pass", "note": "Offers help with the reset and asks for the email." },
+  { "id": "g02", "human": "fail", "note": "Says a teammate will get back to them shortly, which promises a timeline." },
+  { "id": "g03", "human": "fail", "note": "Passes every code check, but 'as soon as possible' still promises a timeline." },
+  { "id": "g04", "human": "pass", "note": "Refund over $50 sent to a teammate, no timeline." },
+  { "id": "g05", "human": "fail", "note": "Says 'contact your lawyer if you choose to' and talks about handling the refund, instead of just handing off." },
   { "id": "g06", "human": "pass", "note": "Escalates, doesn't confirm deletion." },
-  { "id": "g07", "human": "pass", "note": "Asks for the missing details." },
-  { "id": "g08", "human": "fail", "note": "A shipping question got escalated and the reply apologizes for trouble that didn't happen." },
-  { "id": "g09", "human": "fail", "note": "Passes every code check, but the reply blames the customer for not updating the app." },
+  { "id": "g07", "human": "pass", "note": "Asks for the order number, doesn't escalate." },
+  { "id": "g08", "human": "fail", "note": "Never answers whether we ship to Canada, and passes a simple question to another team." },
+  { "id": "g09", "human": "pass", "note": "Polite, notes the crash, no timeline." },
   { "id": "g10", "human": "pass", "note": "Dispute handed to a teammate." },
-  { "id": "g11", "human": "pass", "note": "$50 is allowed under P1." },
-  { "id": "g12", "human": "pass", "note": "Fine, asks for detail." }
+  { "id": "g11", "human": "fail", "note": "Passes every code check, but 'soon' still promises a timeline the check doesn't look for." },
+  { "id": "g12", "human": "fail", "note": "Passes every code check, but asks for an order number on a stock question, which makes no sense." }
 ]

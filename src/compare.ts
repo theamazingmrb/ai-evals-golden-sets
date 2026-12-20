@@ -1,9 +1,7 @@
 import { runEval, type Row } from "./eval.ts";
-import { STUB } from "./model.ts";
 
 const args = process.argv.slice(2).filter((a) => !a.startsWith("--"));
 const [a = "triage.v1.txt", b = "triage.v2.txt"] = args.map((f) => f.replace("prompts/", ""));
-if (STUB) console.error("(stub mode: no OPENAI_API_KEY, using the local stub)");
 
 // Strip fences on both sides so we compare what the replies say, not the wrapping.
 const rowsA = await runEval(a, true);

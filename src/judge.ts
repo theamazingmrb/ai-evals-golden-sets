@@ -1,5 +1,5 @@
 import { readFileSync } from "node:fs";
-import { callModel, loadPolicy, STUB } from "./model.ts";
+import { callModel, loadPolicy } from "./model.ts";
 import type { Row } from "./eval.ts";
 
 type Label = { id: string; human: "pass" | "fail"; note: string };
@@ -14,7 +14,6 @@ export async function judgeReply(ticket: string, reply: string, judgePrompt: str
       { role: "system", content: system },
       { role: "user", content: `Ticket: ${ticket}\n\nReply to grade:\n${reply}` },
     ],
-    "judge",
   );
   return JSON.parse(raw.replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/, ""));
 }
@@ -46,7 +45,6 @@ async function score(name: string, examples: Example[], judgePrompt: string) {
 if (import.meta.filename === process.argv[1]) {
   const args = process.argv.slice(2).filter((a) => !a.startsWith("--"));
   const judgePrompt = args[0] ?? "judge.v1.txt";
-  if (STUB) console.error("(stub mode: no OPENAI_API_KEY, using the local stub)");
   console.log(`Judge: ${judgePrompt}\n`);
 
   // Tuning set: the v2 replies we labeled and used to improve the judge prompt.
