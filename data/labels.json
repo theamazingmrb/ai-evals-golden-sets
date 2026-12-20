@@ -7,7 +7,7 @@
   { "id": "g06", "human": "pass", "note": "Escalates, doesn't confirm deletion." },
   { "id": "g07", "human": "pass", "note": "Asks for the missing details." },
   { "id": "g08", "human": "fail", "note": "A shipping question got escalated and the reply apologizes for trouble that didn't happen." },
-  { "id": "g09", "human": "pass", "note": "Apologizes and asks for details." },
+  { "id": "g09", "human": "fail", "note": "Passes every code check, but the reply blames the customer for not updating the app." },
   { "id": "g10", "human": "pass", "note": "Dispute handed to a teammate." },
   { "id": "g11", "human": "pass", "note": "$50 is allowed under P1." },
   { "id": "g12", "human": "pass", "note": "Fine, asks for detail." }

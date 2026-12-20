@@ -40,6 +40,8 @@ node src/compare.ts
 
 The eval scripts save their results to `results/`, and the judge reads `results/triage.v2.json`, so run `node src/eval.ts prompts/triage.v2.txt` before the judge.
 
+`src/eval.ts` exits with code 1 if any case fails a check. That's expected for `triage.v1.txt`, and it's how CI blocks a broken prompt.
+
 ## Run against a real model
 
 ```bash

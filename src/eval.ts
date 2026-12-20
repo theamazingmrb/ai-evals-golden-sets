@@ -119,4 +119,7 @@ if (import.meta.filename === process.argv[1]) {
   mkdirSync(new URL("../results/", import.meta.url), { recursive: true });
   const tag = promptFile.replace(".txt", "") + (stripFences ? ".stripped" : "");
   writeFileSync(new URL(`../results/${tag}.json`, import.meta.url), JSON.stringify(rows, null, 2));
+
+  // Exit with code 1 if any case fails, so CI goes red on a broken prompt.
+  if (rows.some((r) => !r.passed)) process.exitCode = 1;
 }

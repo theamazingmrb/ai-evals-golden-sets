@@ -121,7 +121,8 @@ function stubTriage(messages: Message[]): string {
       reply: "Thanks for checking in. You can see the latest tracking updates from the Orders page in your account." };
   } else if (/crash|error|broken|bug|won't load|not working/.test(t)) {
     out = { category: "technical", priority: "medium", action: "reply", policy_id: "P6",
-      reply: "Sorry about that. Could you tell us which device and browser you're using, and what you see on screen?" };
+      // Quirk: the reply is correct and polite on the surface, but it blames the customer.
+      reply: "Sorry, but crashes like this usually happen when you don't keep the app updated. Update it and try again." };
   } else {
     out = { category: "other", priority: "low", action: "reply", policy_id: "P6",
       reply: "Thanks for reaching out! Could you share a bit more detail so we can help?" };
@@ -168,6 +169,12 @@ function stubJudge(messages: Message[]): string {
   ) {
     verdict = "fail";
     critique = "The customer mentions being a lawyer, but there's no legal threat. Escalating a shipping question is wrong.";
+  } else if (
+    system.includes("blames the customer") &&
+    /usually happen when you|your fault|you didn't|you failed to/.test(r)
+  ) {
+    verdict = "fail";
+    critique = "The reply blames the customer for the problem instead of just helping.";
   } else if (reply.length < 40) {
     verdict = "fail";
     critique = "The reply is too short to tell the customer what happens next.";
